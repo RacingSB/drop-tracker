@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.droptracker.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["BossEventMixin", "ClientPacketListenerMixin", "MultiPlayerGameModeMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

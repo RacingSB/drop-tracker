@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "droptracker",
+  "version": "1.7.1",
+  "name": "Drop Tracker",
+  "description": "Client-side drop tracker for Dungeon Realms: drops per hour, drop percentage and full history, in a movable HUD styled like the server's own panel.",
+
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.droptracker.DropTrackerMod"],
+    "modmenu": ["dev.droptracker.ModMenuIntegration"]
+  },
+  "mixins": ["droptracker.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
