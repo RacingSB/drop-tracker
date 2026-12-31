@@ -21,26 +21,93 @@ A client-side Fabric mod for **Dungeon Realms** that counts your drops, kills, e
 
 Every line on the panel can be hidden, recoloured or reordered.
 
-| Panel | Event timers |
+## Every menu
+
+All numbers in these pictures are made up. They are **not** real drop rates.
+
+### The panel
+
+Show everything, or only the lines you want. The second picture shows only Tier 5.
+
+| All tiers | Tier 5 only |
 |---|---|
-| ![Drop panel](images/panel.png) | ![Event timers](images/events.png) |
+| ![Drop panel with all tiers](images/panel.png) | ![Drop panel with only Tier 5](images/panel-t5.png) |
 
-<details>
-<summary>More screenshots</summary>
+### Settings
 
-**Settings**
-![Settings](images/settings.png)
+Turn each line on or off, change its colour and order, and pick what the numbers mean.
 
-**Drop history**
-![Drop history](images/history.png)
+![Settings menu](images/settings.png)
 
-**Combat**
-![Combat page](images/combat.png)
+### Move and resize
 
-**Relic test**
-![Relic test](images/relics.png)
+Drag the panel, event timers and drop popup anywhere. Scroll over one to resize it.
 
-</details>
+![Move screen](images/move.png)
+
+### Event timers
+
+| Full layout | Compact layout |
+|---|---|
+| ![Event timers](images/events.png) | ![Compact event timers](images/events-compact.png) |
+
+Choose which events to show, their colours, a minimum level, a sound and more.
+
+![Event timer settings](images/event-settings.png)
+
+### Drop history
+
+Every drop, newest first. Hover over one in game to see its stats.
+
+![List of all drops](images/history.png)
+
+Or totals for each day:
+
+![Drop totals per day](images/history-days.png)
+
+### Combat
+
+**Overview:** damage per second, average hit, and where your damage comes from.
+
+![Combat overview](images/combat.png)
+
+**Procs:** how often each enchantment triggers and how hard those hits are.
+
+![Combat procs](images/combat-procs.png)
+
+**Monsters:** your damage against each monster.
+
+![Combat by monster](images/combat-monsters.png)
+
+**Weapons:** compare the weapons you used.
+
+![Combat by weapon](images/combat-weapons.png)
+
+**Hits:** your last 500 hits, one by one.
+
+![Combat hit by hit](images/combat-hits.png)
+
+### Relic test
+
+**Relics:** spawn rates with and without each relic, and whether it does what it promises.
+
+![Relic comparison](images/relics.png)
+
+**Slimes** and **Binders:** what loot slimes and Mystic Realmbinders dropped for you, and how often.
+
+![Loot slime drops](images/relics-slimes.png)
+
+![Mystic Realmbinder drops](images/relics-binders.png)
+
+**Tablets:** every Fated Tablet you got, where it dropped, and the rate in each place.
+
+![Fated Tablets](images/relics-tablets.png)
+
+### Low HP energy bar
+
+The energy bar above your crosshair changes colour when your health is low. Left is normal, right is below 50% health. You choose the colour and the percentage.
+
+![Energy bar at normal and low health](images/energy-bar.png)
 
 ## Install
 
